@@ -1,7 +1,0 @@
-{
-  "name": "events-app",
-  "integrations": {
-    "capacitor": {}
-  },
-  "type": "angular"
-}

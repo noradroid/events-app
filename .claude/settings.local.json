@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx expo:*)",
+      "Bash(npm test:*)",
+      "Bash(npx expo-doctor:*)",
+      "Bash(npx vite:*)",
+      "Bash(npx vitest:*)"
+    ]
+  }
+}
